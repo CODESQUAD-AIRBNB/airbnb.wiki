@@ -71,16 +71,16 @@ chore | 소스 코드를 건들지 않는 작업 (빌드 업무 수정)
 design | 디자인 (스토리 보드) 작업
 
 ```
-커밋 타입: 커밋 제목 (#이슈번호)
+커밋 타입: 커밋 제목 (owner(orgnization)명/저장소명#이슈번호)
 
 - 세부 내용1
 - 세부 내용2
     - 세부 내용 2-1
 ```   
-예시) feat: 기능 추가 (#1)
+예시) feat: 기능 추가 (CODESQUAD-AIRBNB/airbnb#1)
 예시 : 이슈번호가 1번일 경우
 
-`feat: Test Commit (#1)`
+`feat: Test Commit (CODESQUAD-AIRBNB/airbnb#1)`
 
 참고링크 : [Link PR to issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword)
 
